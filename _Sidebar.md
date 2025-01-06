@@ -4,7 +4,7 @@
 
 ## ⚖️ 규칙
 
-- ⚖️ [그라운드 룰](https://github.com/boostcampwm-2024/web07-Ask-It/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
+- ⚖️ [그라운드 룰](https://github.com/boostcampwm-2024/refactor-web07-Ask-It/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
 
 ## 📂 개발 기록
 
@@ -23,14 +23,12 @@
 
 ## 📅 회의록
 
-- 📅 [회의록](https://mango-seahorse-2f0.notion.site/13473e4ec58f80149c8df8bd70bc1319?pvs=74)
+- 📅 [회의록](https://mango-seahorse-2f0.notion.site/17373e4ec58f80e4bf94d0ac0e62c616?pvs=4)
 
 ## ✅ 스크럼
 
-- ✅ [스크럼 일지](https://mango-seahorse-2f0.notion.site/95e67bf9f90442e7897c06f8b007935a)
+- ✅ [스크럼 일지](https://mango-seahorse-2f0.notion.site/17373e4ec58f800cb55eef210cb263c6?pvs=4)
 
 ## 🔄 그룹 회고
 
-- 🔄 [그롭 회고](https://mango-seahorse-2f0.notion.site/13f73e4ec58f805c8498d87acc93c723?pvs=74)
-
-## 📝 메모장
+- 🔄 [그롭 회고](https://mango-seahorse-2f0.notion.site/17373e4ec58f808f9077fa20995a1c0f?pvs=4)
