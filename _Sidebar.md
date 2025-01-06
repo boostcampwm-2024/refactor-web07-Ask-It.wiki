@@ -1,6 +1,6 @@
 ## 📖 소개
 
-- 🎯 [리팩토링 목표](https://github.com/boostcampwm-2024/refactor-web07-Ask-It/wiki/%EB%A6%AC%ED%8C%A9%ED%86%A0%EB%A7%81-%EB%AA%A9%ED%91%9C)
+- 🎯 [리팩토링 목표](https://github.com/boostcampwm-2024/refactor-web07-Ask-It/wiki#%EB%AA%A9%ED%91%9C)
 
 ## ⚖️ 규칙
 
