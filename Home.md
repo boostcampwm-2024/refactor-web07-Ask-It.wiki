@@ -1,6 +1,4 @@
-# 리팩토링하는 프로젝트
-
-[실시간 Q&A 서비스 Ask-It](https://github.com/boostcampwm-2024/web07-Ask-It)
+- origin repository: [실시간 Q&A 서비스 Ask-It](https://github.com/boostcampwm-2024/web07-Ask-It)
 
 
 # 목표
