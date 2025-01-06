@@ -1,8 +1,5 @@
 ## 📖 소개
 
-- 📌 [프로젝트 소개](https://github.com/boostcampwm-2024/web07-Ask-It/wiki)
-- 👥 [팀 소개](https://github.com/boostcampwm-2024/web07-Ask-It/wiki/%ED%8C%80-%EC%86%8C%EA%B0%9C)
-- 📝 [기획서](https://www.figma.com/design/5Esz5UYIesZCy79vifOdBg/Ask-it?node-id=284-44&node-type=canvas&t=kqGKRGUpMQMrFuYQ-0)
 - 🎯 [리팩토링 목표](https://github.com/boostcampwm-2024/refactor-web07-Ask-It/wiki/%EB%A6%AC%ED%8C%A9%ED%86%A0%EB%A7%81-%EB%AA%A9%ED%91%9C)
 
 ## ⚖️ 규칙
