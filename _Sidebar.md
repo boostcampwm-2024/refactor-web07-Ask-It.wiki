@@ -9,7 +9,7 @@
 ## 📂 개발 기록
 
 ### 🤝 CULTURE
-- [협업 문화](https://github.com/boostcampwm-2024/web07-Ask-It/wiki/%ED%98%91%EC%97%85-%EB%AC%B8%ED%99%94)
+
 
 ### ⚙️ COMMON
 
