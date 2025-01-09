@@ -8,18 +8,11 @@
 
 ## 📂 개발 기록
 
-### 🤝 CULTURE
-
-
-### ⚙️ COMMON
-
-
-### 🛠️ INFRA
-
-
 ### 💻 FE
 
 ### 💻 BE
+
+- [RBAC(Role-Based Access Control) 도입](https://github.com/boostcampwm-2024/refactor-web07-Ask-It/wiki/RBAC(Role%E2%80%90Based-Access-Control)-%EB%8F%84%EC%9E%85)
 
 ## 📅 회의록
 
