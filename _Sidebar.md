@@ -14,14 +14,10 @@
 
 - [RBAC(Role-Based Access Control) 도입](https://github.com/boostcampwm-2024/refactor-web07-Ask-It/wiki/RBAC(Role%E2%80%90Based-Access-Control)-%EB%8F%84%EC%9E%85)
 
-## 📅 회의록
+## 📅 [회의록](https://mango-seahorse-2f0.notion.site/17373e4ec58f80e4bf94d0ac0e62c616?pvs=4)
 
-- 📅 [회의록](https://mango-seahorse-2f0.notion.site/17373e4ec58f80e4bf94d0ac0e62c616?pvs=4)
+## ✅ [스크럼](https://mango-seahorse-2f0.notion.site/17373e4ec58f800cb55eef210cb263c6?pvs=4)
 
-## ✅ 스크럼
+## 🔄 [그룹 회고](https://mango-seahorse-2f0.notion.site/17373e4ec58f808f9077fa20995a1c0f?pvs=4)
 
-- ✅ [스크럼 일지](https://mango-seahorse-2f0.notion.site/17373e4ec58f800cb55eef210cb263c6?pvs=4)
-
-## 🔄 그룹 회고
-
-- 🔄 [그롭 회고](https://mango-seahorse-2f0.notion.site/17373e4ec58f808f9077fa20995a1c0f?pvs=4)
+- [1.10](https://github.com/boostcampwm-2024/refactor-web07-Ask-It/wiki/01.10-(%EA%B7%B8%EB%A3%B9%ED%9A%8C%EA%B3%A0))
