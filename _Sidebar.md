@@ -27,3 +27,4 @@
 ## 🔄 [그룹 회고](https://mango-seahorse-2f0.notion.site/17373e4ec58f808f9077fa20995a1c0f?pvs=4)
 
 - [1.10](https://github.com/boostcampwm-2024/refactor-web07-Ask-It/wiki/01.10-(%EA%B7%B8%EB%A3%B9%ED%9A%8C%EA%B3%A0))
+- [1.17](https://github.com/boostcampwm-2024/refactor-web07-Ask-It/wiki/01.17-(%EA%B7%B8%EB%A3%B9%ED%9A%8C%EA%B3%A0))
