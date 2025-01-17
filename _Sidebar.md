@@ -14,6 +14,7 @@
 ### 💻 BE
 
 - [RBAC(Role-Based Access Control) 도입](https://github.com/boostcampwm-2024/refactor-web07-Ask-It/wiki/RBAC(Role%E2%80%90Based-Access-Control)-%EB%8F%84%EC%9E%85)
+- [부하테스트](https://github.com/boostcampwm-2024/refactor-web07-Ask-It/wiki/%EB%B6%80%ED%95%98%ED%85%8C%EC%8A%A4%ED%8A%B8)
 
 ## 📄 릴리즈 노트
 
