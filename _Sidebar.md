@@ -21,6 +21,14 @@
 
 - [v1.0.0](https://github.com/boostcampwm-2024/refactor-web07-Ask-It/releases/tag/v1.0.0)
 
+## 🔎 분석 및 고찰
+
+### 부하테스트 결과
+
+- [API 부하 테스트](https://github.com/wlgh1553/Ask-It-LoadTest/blob/main/api-scenario/README.md)
+- [WebSocket 채팅 테스트](https://github.com/wlgh1553/Ask-It-LoadTest/blob/main/chatting-scenario/README.md)
+- [캐시 성능 테스트](https://github.com/wlgh1553/Ask-It-LoadTest/blob/main/cache-scenario/README.md)
+
 ## 📅 [회의록](https://mango-seahorse-2f0.notion.site/17373e4ec58f80e4bf94d0ac0e62c616?pvs=4)
 
 ## ✅ [스크럼](https://mango-seahorse-2f0.notion.site/17373e4ec58f800cb55eef210cb263c6?pvs=4)
