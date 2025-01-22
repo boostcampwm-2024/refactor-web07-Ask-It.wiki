@@ -29,9 +29,13 @@
 - [WebSocket 채팅 테스트](https://github.com/wlgh1553/Ask-It-LoadTest/blob/main/chatting-scenario/README.md)
 - [캐시 성능 테스트](https://github.com/wlgh1553/Ask-It-LoadTest/blob/main/cache-scenario/README.md)
 
-## 📅 [회의록](https://mango-seahorse-2f0.notion.site/17373e4ec58f80e4bf94d0ac0e62c616?pvs=4)
+## 📅 회의록
 
-## ✅ [스크럼](https://mango-seahorse-2f0.notion.site/17373e4ec58f800cb55eef210cb263c6?pvs=4)
+- [노션 회의록](https://mango-seahorse-2f0.notion.site/17373e4ec58f80e4bf94d0ac0e62c616?pvs=4)
+
+## ✅ 스크럼
+
+- [노션 스크럼 일지](https://mango-seahorse-2f0.notion.site/17373e4ec58f800cb55eef210cb263c6?pvs=4)
 
 ## 🔄 [그룹 회고](https://mango-seahorse-2f0.notion.site/17373e4ec58f808f9077fa20995a1c0f?pvs=4)
 
