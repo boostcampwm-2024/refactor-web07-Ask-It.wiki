@@ -16,6 +16,7 @@
 
 - [RBAC(Role-Based Access Control) 도입](https://github.com/boostcampwm-2024/refactor-web07-Ask-It/wiki/RBAC(Role%E2%80%90Based-Access-Control)-%EB%8F%84%EC%9E%85)
 - [부하테스트](https://github.com/boostcampwm-2024/refactor-web07-Ask-It/wiki/%EB%B6%80%ED%95%98%ED%85%8C%EC%8A%A4%ED%8A%B8)
+- [좋아요 토글 동시성 문제 해결기](https://github.com/boostcampwm-2024/refactor-web07-Ask-It/wiki/%EC%A2%8B%EC%95%84%EC%9A%94-%ED%86%A0%EA%B8%80-%EB%8F%99%EC%8B%9C%EC%84%B1-%EB%AC%B8%EC%A0%9C-%ED%95%B4%EA%B2%B0)
 
 ## 📄 릴리즈 노트
 
