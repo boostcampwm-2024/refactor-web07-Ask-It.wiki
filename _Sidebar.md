@@ -23,7 +23,7 @@
 
 ## 🔎 분석 및 고찰
 
-### 부하테스트 결과
+### 🌟 부하테스트 결과
 
 - [API 부하 테스트](https://github.com/wlgh1553/Ask-It-LoadTest/blob/main/api-scenario/README.md)
 - [WebSocket 채팅 테스트](https://github.com/wlgh1553/Ask-It-LoadTest/blob/main/chatting-scenario/README.md)
