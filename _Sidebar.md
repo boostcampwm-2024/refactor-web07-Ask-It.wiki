@@ -12,6 +12,8 @@
 
 ### 💻 FE
 
+- [프로젝트 구조 개선](https://github.com/boostcampwm-2024/refactor-web07-Ask-It/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B5%AC%EC%A1%B0-%EA%B0%9C%EC%84%A0)
+
 ### 💻 BE
 
 - [RBAC(Role-Based Access Control) 도입](https://github.com/boostcampwm-2024/refactor-web07-Ask-It/wiki/RBAC(Role%E2%80%90Based-Access-Control)-%EB%8F%84%EC%9E%85)
