@@ -52,29 +52,10 @@
     - `Role`, `Permission` 모델 추가
     - `RolePermission` 모델로 다대다 관계 구성
     - 기존 `UserSessionToken`과 `Role`을 연결하여, 유저가 어떤 Role을 가지고 있는지 DB에서 쉽게 조회할 수 있도록 함.
-    
-    ```
-    model Role {
-      name         String   @id
-      permissions  RolePermission[]
-      tokens       UserSessionToken[] @relation("RoleTokens")
-    }
-    
-    model Permission {
-      permissionId  Int     @id @default(autoincrement()) @map("permission_id")
-      description   String  @unique
-      roles         RolePermission[]
-    }
-    
-    model RolePermission {
-      role         Role       @relation(fields: [roleName], references: [name])
-      roleName     String
-      permission   Permission @relation(fields: [permissionId], references: [permissionId])
-      permissionId Int        @map("permission_id")
-    
-      @@id([roleName, permissionId])
-    }
-    ```
+
+<div align="center">
+<img src="https://github.com/user-attachments/assets/f76f3201-faf0-4b5e-91d0-a05ab6451d32" width="70%" />
+</div>
     
 2. **기존 서비스 로직의 ‘호스트 여부(isHost)’ 체크 제거**
     - `SessionAuthRepository`에서 `findByTokenWithPermissions()`를 통해 해당 토큰이 어떤 Role을 가지고 있고, 그 Role에 어떤 `Permission`이 있는지 조회하도록 변경.
