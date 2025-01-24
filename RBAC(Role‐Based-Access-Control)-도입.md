@@ -116,8 +116,8 @@
 
 ## ⚙️ **트러블슈팅**
 
-- **문제 상황**: Role과 Permission을 Postgres에 적용하는 과정에서 다대다 관계 설정이 잘못되어, `prisma migrate`가 오류가 나거나 중복 컬럼이 생성됨.
-- **원인 분석**: Prisma에서 다대다 관계를 구성하려면 `@@id()` 등의 복합 키 설정을 올바르게 해줘야 함.
+- **문제 상황**: Role과 Permission을 Postgres에 적용하는 과정에서 다대다 관계 설정이 잘못되어, `prisma migrate`가 오류가 발생함.
+- **원인 분석**: Prisma에서 다대다 관계를 구성하려고 했기 때문.
 - **해결 방법**: `RolePermission` 모델을 생성하고, `roleName`과 `permissionId`를 복합 Primary Key로 지정하여 다대다 관계를 정상화.
     
     ```
