@@ -51,3 +51,4 @@
 - [1.10](https://github.com/boostcampwm-2024/refactor-web07-Ask-It/wiki/01.10-(%EA%B7%B8%EB%A3%B9%ED%9A%8C%EA%B3%A0))
 - [1.17](https://github.com/boostcampwm-2024/refactor-web07-Ask-It/wiki/01.17-(%EA%B7%B8%EB%A3%B9%ED%9A%8C%EA%B3%A0))
 - [2.7](https://github.com/boostcampwm-2024/refactor-web07-Ask-It/wiki/02.07-(%EA%B7%B8%EB%A3%B9%ED%9A%8C%EA%B3%A0))
+- [2.14](https://github.com/boostcampwm-2024/refactor-web07-Ask-It/wiki/02.14-(%EA%B7%B8%EB%A3%B9%ED%9A%8C%EA%B3%A0))
