@@ -27,6 +27,8 @@
 
 - [v1.0.0](https://github.com/boostcampwm-2024/refactor-web07-Ask-It/releases/tag/v1.0.0)
 - [v1.0.1](https://github.com/boostcampwm-2024/refactor-web07-Ask-It/releases/tag/v1.0.1)
+- [v1.1.0](https://github.com/boostcampwm-2024/refactor-web07-Ask-It/releases/tag/v1.1.0)
+- [v1.2.0](https://github.com/boostcampwm-2024/refactor-web07-Ask-It/releases/tag/v1.2.0)
 
 ## 🔎 분석 및 고찰
 
