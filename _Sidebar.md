@@ -12,6 +12,10 @@
 
 ## 📂 개발 기록
 
+### 💻 AI
+
+- [인공지능 기능 개선 판별 및 비속어 탐지 시스템 개발](https://github.com/boostcampwm-2024/refactor-web07-Ask-It/wiki/%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5-%EA%B8%B0%EB%8A%A5-%EA%B0%9C%EC%84%A0-%ED%8C%90%EB%B3%84-%EB%B0%8F-%EB%B9%84%EC%86%8D%EC%96%B4-%ED%83%90%EC%A7%80-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EA%B0%9C%EB%B0%9C)
+
 ### 💻 FE
 
 - [프로젝트 구조 개선](https://github.com/boostcampwm-2024/refactor-web07-Ask-It/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B5%AC%EC%A1%B0-%EA%B0%9C%EC%84%A0)
