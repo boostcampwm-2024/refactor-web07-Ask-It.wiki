@@ -15,6 +15,7 @@
 ### 💻 FE
 
 - [프로젝트 구조 개선](https://github.com/boostcampwm-2024/refactor-web07-Ask-It/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B5%AC%EC%A1%B0-%EA%B0%9C%EC%84%A0)
+- [사용자 경험 개선을 위한 LLM 응답 스트리밍 도입](https://github.com/boostcampwm-2024/refactor-web07-Ask-It/wiki/%EC%82%AC%EC%9A%A9%EC%9E%90-%EA%B2%BD%ED%97%98-%EA%B0%9C%EC%84%A0%EC%9D%84-%EC%9C%84%ED%95%9C-LLM-%EC%9D%91%EB%8B%B5-%EC%8A%A4%ED%8A%B8%EB%A6%AC%EB%B0%8D-%EB%8F%84%EC%9E%85)
 
 ### 💻 BE
 
